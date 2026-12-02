@@ -95,4 +95,3 @@ MIT License. The first version was extracted from the maintainer's [`engineering
 ## Contributing
 
 Contributions should include a focused example, tests for executable behavior, clear limits, and no private data or credentials.
-

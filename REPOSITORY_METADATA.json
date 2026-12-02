@@ -1,0 +1,11 @@
+{
+  "name": "repository-map-skill",
+  "description": "Bounded, privacy-conscious file inventory for coding agents.",
+  "visibility": "public",
+  "topics": [
+    "agent-skills",
+    "developer-tools",
+    "repository-analysis",
+    "python"
+  ]
+}
